@@ -1,4 +1,11 @@
 #include <sdkhooks>
+#tryinclude <titan_build> // written by the release build
+
+#if defined TITAN_BUILD_VERSION
+	#define PLUGIN_VERSION TITAN_BUILD_VERSION
+#else
+	#define PLUGIN_VERSION "1.0"
+#endif
 
 bool
 	g_bHeadshot[MAXPLAYERS+1];
@@ -7,7 +14,7 @@ public Plugin myinfo =
 {
 	name		=	"Titan.TF - Headshots",
 	author		=	"myst",
-	version		=	"1.0",
+	version		=	PLUGIN_VERSION,
 	url			=	"https://titan.tf"
 }
 
