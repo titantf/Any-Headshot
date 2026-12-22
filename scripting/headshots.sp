@@ -1,7 +1,7 @@
 #include <sdkhooks>
 
 bool
-	g_bHeadshot[MAXPLAYERS+1] = false;
+	g_bHeadshot[MAXPLAYERS+1];
 	
 public Plugin myinfo =
 {
